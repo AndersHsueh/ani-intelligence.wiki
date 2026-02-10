@@ -1,5 +1,7 @@
 # Available Tools
 
+> 📖 **Languages**: English only | [中文翻译征集中](https://github.com/AndersHsueh/Alice/issues) | [日本語翻訳募集中](https://github.com/AndersHsueh/Alice/issues)
+
 Complete reference for all 7 builtin tools in ALICE.
 
 ---

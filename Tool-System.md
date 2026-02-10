@@ -1,5 +1,7 @@
 # Tool System
 
+> 📖 **Languages**: English only | [中文翻译征集中](https://github.com/AndersHsueh/Alice/issues) | [日本語翻訳募集中](https://github.com/AndersHsueh/Alice/issues)
+
 ALICE's Tool System enables AI to perform real-world tasks through **Function Calling**. Instead of just answering questions, ALICE can read files, search directories, execute commands, and more.
 
 ## Overview

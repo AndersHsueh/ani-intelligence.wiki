@@ -1,5 +1,7 @@
 # Architecture
 
+> 📖 **Languages**: English only | [中文翻译征集中](https://github.com/AndersHsueh/Alice/issues) | [日本語翻訳募集中](https://github.com/AndersHsueh/Alice/issues)
+
 Technical architecture and design of ALICE.
 
 ## High-Level Overview

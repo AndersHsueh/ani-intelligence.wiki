@@ -1,5 +1,7 @@
 # Dangerous Commands
 
+> 📖 **Languages**: English only | [中文翻译征集中](https://github.com/AndersHsueh/Alice/issues) | [日本語翻訳募集中](https://github.com/AndersHsueh/Alice/issues)
+
 Understanding ALICE's safety features for executing system commands.
 
 ## Overview

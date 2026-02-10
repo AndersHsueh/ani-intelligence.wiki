@@ -1,5 +1,7 @@
 # Development Guide
 
+> 📖 **Languages**: English only | [中文翻译征集中](https://github.com/AndersHsueh/Alice/issues) | [日本語翻訳募集中](https://github.com/AndersHsueh/Alice/issues)
+
 Guide for developers who want to contribute to ALICE or understand its internals.
 
 ## Prerequisites
