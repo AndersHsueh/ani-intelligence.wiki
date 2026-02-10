@@ -1,77 +1,81 @@
-# Welcome to ALICE Wiki
+# Welcome to ALICE Wiki | 欢迎访问 ALICE Wiki | ALICE Wiki へようこそ
 
-**ALICE** (AI Language Command-line Interface & Executive) is a modern AI-powered CLI assistant with complete Function Calling support.
-
-[![Version](https://img.shields.io/badge/version-0.2.0-blue.svg)](https://github.com/AndersHsueh/Alice)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Node](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](https://nodejs.org/)
-
-## 🚀 Quick Start
-
-- **[Installation Guide](Installation)** - How to install ALICE
-- **[Quick Start](Quick-Start)** - Get started in 5 minutes
-- **[Configuration](Configuration)** - Configure ALICE for your needs
-
-## 📚 Documentation
-
-### User Guides
-- **[Basic Usage](Basic-Usage)** - Learn the basics
-- **[Commands Reference](Commands-Reference)** - All available commands
-- **[Tool System](Tool-System)** - Understanding Function Calling tools
-- **[Available Tools](Available-Tools)** - 7 builtin tools explained
-
-### Configuration
-- **[Settings File](Settings-File)** - Complete settings.jsonc reference
-- **[Model Configuration](Model-Configuration)** - Configure LLM models
-- **[Environment Variables](Environment-Variables)** - Using env vars safely
-
-### Advanced
-- **[Dangerous Commands](Dangerous-Commands)** - Safety features explained
-- **[Multi-Model Setup](Multi-Model-Setup)** - Configure multiple LLM backends
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-
-## 🔧 What's New in v0.2.0
-
-### Function Calling Tool System
-ALICE now supports complete Function Calling capabilities:
-
-- ✅ **7 Builtin Tools** - File operations, system info, command execution
-- ✅ **Smart Tool Selection** - AI automatically chooses the right tool
-- ✅ **Real-time Status** - See tool execution progress
-- ✅ **Safety First** - Dangerous commands require confirmation
-- ✅ **Cross-platform** - Works on Windows, macOS, and Linux
-
-### Example
-```bash
-> You: What time is it?
-
-[⏰ getCurrentDateTime] Executing...
-[✅ getCurrentDateTime] Success
-
-Alice: It's February 10, 2026, 10:10 PM, Tuesday.
-```
-
-[Read the full release notes →](https://github.com/AndersHsueh/Alice/blob/master/RELEASE_v0.2.0.md)
-
-## 🆘 Getting Help
-
-- **[FAQ](FAQ)** - Frequently asked questions
-- **[Troubleshooting](Troubleshooting)** - Fix common problems
-- **[GitHub Issues](https://github.com/AndersHsueh/Alice/issues)** - Report bugs or request features
-
-## 🤝 Contributing
-
-Interested in contributing? Check out:
-- **[Development Guide](Development-Guide)** - Set up development environment
-- **[Architecture](Architecture)** - Understand ALICE's architecture
-- **[Contributing Guidelines](https://github.com/AndersHsueh/Alice/blob/master/CONTRIBUTING.md)** - How to contribute
-
-## 📄 License
-
-ALICE is open-source software licensed under the MIT License.
+**ALICE** - AI-powered Linux-style Interactive Command-line Executor  
+AI 驱动的交互式命令行助手 | AI 駆動の対話型コマンドラインアシスタント
 
 ---
 
-<div align="center">
-Made with ❤️ by Anders | <a href="https://github.com/AndersHsueh/Alice">GitHub Repository</a>
-</div>
+## Choose Your Language | 选择语言 | 言語を選択
+
+<table>
+<tr>
+<td width="33%" align="center">
+<h3>🇺🇸 English</h3>
+<a href="Home-en">
+<img src="https://img.shields.io/badge/Read_in-English-blue?style=for-the-badge" />
+</a>
+<br><br>
+<p>Complete documentation in English</p>
+</td>
+<td width="33%" align="center">
+<h3>🇨🇳 中文</h3>
+<a href="Home-zh">
+<img src="https://img.shields.io/badge/阅读-中文-red?style=for-the-badge" />
+</a>
+<br><br>
+<p>完整的中文文档</p>
+</td>
+<td width="33%" align="center">
+<h3>🇯🇵 日本語</h3>
+<a href="Home-ja">
+<img src="https://img.shields.io/badge/読む-日本語-white?style=for-the-badge" />
+</a>
+<br><br>
+<p>完全な日本語ドキュメント</p>
+</td>
+</tr>
+</table>
+
+---
+
+## 📚 Quick Links | 快速链接 | クイックリンク
+
+### Core Pages | 核心页面 | コアページ
+
+| English | 中文 | 日本語 |
+|---------|------|--------|
+| [Installation](Installation-en) | [安装指南](Installation-zh) | [インストール](Installation-ja) |
+| [Quick Start](Quick-Start-en) | [快速开始](Quick-Start-zh) | [クイックスタート](Quick-Start-ja) |
+| [FAQ](FAQ-en) | [常见问题](FAQ-zh) | [よくある質問](FAQ-ja) |
+
+### All Documentation | 全部文档 | すべてのドキュメント
+
+Please choose your language above to view the complete documentation.  
+请在上方选择您的语言以查看完整文档。  
+上記から言語を選択して完全なドキュメントをご覧ください。
+
+---
+
+## 🔗 Links | 链接 | リンク
+
+- **GitHub**: https://github.com/AndersHsueh/Alice
+- **Issues**: https://github.com/AndersHsueh/Alice/issues
+- **Latest Release**: [v0.2.0](https://github.com/AndersHsueh/Alice/releases/tag/v0.2.0)
+
+---
+
+## 🚀 About ALICE | 关于 ALICE | ALICE について
+
+**English**: An intelligent CLI assistant that combines conversational AI with real-world tools through Function Calling.
+
+**中文**: 一个结合对话式 AI 与真实工具的智能命令行助手，通过函数调用实现强大功能。
+
+**日本語**: 関数呼び出しを通じて、対話型 AI と実世界のツールを組み合わせたインテリジェントな CLI アシスタント。
+
+---
+
+**Get Started | 开始使用 | 始めましょう**
+
+Choose your language above ↑  
+在上方选择语言 ↑  
+上の言語を選択 ↑
